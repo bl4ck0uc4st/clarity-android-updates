@@ -1,16 +1,25 @@
-# Clarity 1.2 for Android
+# Clarity 1.4 for Android
 
-[Download Clarity 1.2](https://raw.githubusercontent.com/bl4ck0uc4st/clarity-android-updates/main/Clarity-1.2.apk) · Android 13 or newer · English and Gujarati
+[Download Clarity 1.4](https://raw.githubusercontent.com/bl4ck0uc4st/clarity-android-updates/main/Clarity-1.4.apk) · Android 13 or newer · English and Gujarati
 
 This experimental listening app works with compatible Bluetooth earbuds. Start with very low volume. Stop immediately for discomfort, ringing, echo or feedback. Clarity cannot diagnose or treat hearing loss. [Seek immediate medical care for sudden hearing loss.](https://www.nidcd.nih.gov/health/sudden-deafness)
 
-## New in 1.2
+## New in 1.4
+
+- **Quiet start** replaces both live volume blocks. Media and call audio fade in over 1.5 seconds after the microphone and earbuds are verified. Clarity softens its own playback at higher volume settings and leaves your phone volume unchanged. Start low, then adjust with + and −.
+- Listening continues through volume changes. The separate Sound check still requires a low, fixed volume.
+- **Bluetooth fixes** from the 1.3 test build are included.
+
+- **Check connection** shows what Android offers for playback, LE microphone use and call audio. It also reports microphone permission. A playback-only connection now has its own instructions.
+- **Buds mic** can try LE Audio or classic Bluetooth call audio when Android offers those options. The app waits up to 30 seconds for the matching microphone. Audio stays muted while it verifies both the input and output. Some devices may still expose only playback.
+
+## Included since 1.2
 
 - **Dark mode** is available near the bottom of the home screen. Choose System, Light or Dark. Your preference is saved in either language.
 - **Separate single-earbud volume** keeps Left only and Right only adjustments independent from Both earbuds. Update the volume using the − and + controls. The unused bud belongs in its case.
 - **Sound check** can offer a single, optional 1 dB step for the side where tones were harder to hear. This choice is independent of the two-ear balance. It requires confirmation, never starts listening, and cannot raise the guided setting past +1 dB. This step is a user preference. The comparison cannot tell you how much amplification is safe.
 
-## Updating from 1.1
+## Updating from 1.1, 1.2 or 1.3
 
 Stop listening, open **App updates → Check now**, choose **Update**, and review the Android installer. Reopen Clarity and check the version number at the bottom. GitHub may take a few minutes to show a new release.
 
@@ -26,7 +35,7 @@ Clarity does not record to files or transmit microphone audio or sound check res
 ## Verify the download
 
 - Package `app.clarity.listen`
-- APK SHA-256 `fa9e3b0b017a879656a44aab94aa83c9e66f87171487680092b9b413dbd0bd3d`
+- APK SHA-256 `1efad37ba5b551e80e293327819f99f0ce42bd35dba8329192c4547e896b4126`
 - Signing certificate SHA-256 `e34152f89b2f0ed7d969e8b3ed4544964c314bfd9e46f163a5a01b49be9296eb`
 
 The [signed release metadata](latest.txt) includes the version, byte length and SHA-256 of this download. The installed app verifies this metadata against its own signing certificate and verifies the downloaded package before handing it to Android.
